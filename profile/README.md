@@ -18,6 +18,7 @@ their time running trucks instead of spreadsheets.
 **Where it's going**
 - ☁️ Running 24/7 in the cloud (in progress)
 - 🗄️ Online PostgreSQL database, multi-company from day one, ready for reporting and AI
+- 🤝 Every company that reaches the bot is recorded from its first message, so its data is ready when the app opens
 - 🌐 Web app with customer access and AI agents on the same data
 - 🚚 Drivers and trucks, with automated weekly driver statements
 - 🏦 Bank reconciliation, receipts, P&L per truck and tax prep
