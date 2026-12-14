@@ -12,6 +12,7 @@ their time running trucks instead of spreadsheets.
 
 **What it does today**
 - 🛰️ Captures every load as dispatchers post it
+- 🔁 Double-checks the dispatch groups twice a day, so no load is missed
 - 🧾 Matches loads against broker and Amazon invoices, so pay is always right
 - 📊 Weekly gross, dispatcher fees, duplicates and cancellations on demand
 
